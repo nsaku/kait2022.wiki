@@ -22,4 +22,4 @@
 [FAO](http://www.fao.org/home/en/)<br/>
 [FAOの統計サイト](https://www.fao.org/faostat/en/)<br/>
 [WHO](https://www.who.int/)<br/>
-[WHO人口統計](https://www.who.int/healthinfo/statistics/)<br/>
+
