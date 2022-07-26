@@ -8,7 +8,7 @@
 
 # 主要なサイト
 
-[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2021/)<br/>
+[リンク公開用（要PW）](http://nozomu.sakura.ne.jp/kait2022/)<br/>
 
 [Google](https://google.co.jp)<br/>
 [paiza.io](https://paiza.io/ja)<br/>
