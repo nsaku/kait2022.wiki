@@ -20,5 +20,6 @@
 [政府統計](https://www.e-stat.go.jp/)<br/>
 [都道府県別統計とランキングで見る県民性](https://todo-ran.com/)<br/>
 [FAO](http://www.fao.org/home/en/)<br/>
+[FAOの統計サイト](https://www.fao.org/faostat/en/)<br/>
 [WHO](https://www.who.int/)<br/>
 [WHO人口統計](https://www.who.int/healthinfo/statistics/)<br/>
