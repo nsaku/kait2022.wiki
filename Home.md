@@ -13,10 +13,10 @@
 [Excelの基本操作（PDF）](https://github.com/nsaku/kait2022/raw/main/220802_sup_excel_basic_use.pdf)<br/>
 [Pythonで平均値計算（PDF）](https://github.com/nsaku/kait2022/raw/main/220802_sup_paiza_python.pdf)<br/>
 
-<!-- ### データ -->
+### データ
 
-<!-- [身長データ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_shincho.zip)<br/> -->
-<!-- [統計に対するイメージ(要PW)](https://github.com/nsaku/kait2021/raw/main/210913_data_toukei_image_pareto.zip)<br/> -->
+[身長データ(要PW)](https://github.com/nsaku/kait2022/raw/main/220802_data_shincho.zip)<br/>
+[統計に対するイメージ(要PW)](https://github.com/nsaku/kait2022/raw/main/220802_data_toukei_image.zip)<br/>
 
 ## 2日目 (8月3日）：検定のこれだけは
 
