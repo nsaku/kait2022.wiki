@@ -50,6 +50,8 @@
 
 [第１３－１５回　補足、発表会（PDF）](https://github.com/nsaku/kait2022/raw/main/220805_lecture13-15.pdf)<br/>
 
+お疲れさまでした！<br/>
+
 [各班の発表会スライド（zipファイル15.3 MB、要PW）](https://github.com/nsaku/kait2022/raw/main/220805_happyoukai.zip)<br/>
 
 # 主要なサイト
